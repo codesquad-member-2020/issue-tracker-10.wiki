@@ -11,3 +11,6 @@
 
 ## hoi
 - Label Component 구현
+
+## Label Component 진행 현황 (2020-06-12)
+
