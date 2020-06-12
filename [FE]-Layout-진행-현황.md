@@ -22,9 +22,10 @@
 
 ## hoi
 - Label Component 구현
-- [ ] 안녕하세요
-
-
+- debounce 처리
+- 사용자가 직접 16진수를 사용해서 Color를 선택할 수 있도록 구현
+- Random Color Picker Button 구현
+- Label item이 없을 때 안내 문구 구현
 
 ### Label Component 진행 현황 (2020-06-12)
 
