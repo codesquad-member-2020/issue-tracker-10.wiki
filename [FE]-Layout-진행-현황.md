@@ -23,5 +23,12 @@
 ## hoi
 - Label Component 구현
 
-## Label Component 진행 현황 (2020-06-12)
+### Label Component 진행 현황 (2020-06-12)
 
+![GIF 2020-06-12 오후 3-17-03](https://user-images.githubusercontent.com/49897409/84471484-623bb580-acc0-11ea-8433-cd50b016154c.gif)
+
+### Label Create , Edit 화면
+![Screenshot 2020-06-12 at 15 23 33](https://user-images.githubusercontent.com/49897409/84471661-c199c580-acc0-11ea-9c07-331ad7c7ff51.jpg)
+
+### 사용할 수 없는 Color에 대한 Error 처리
+![Screenshot 2020-06-12 at 15 25 06](https://user-images.githubusercontent.com/49897409/84471760-fad23580-acc0-11ea-8f29-817bd28f906f.jpg)
