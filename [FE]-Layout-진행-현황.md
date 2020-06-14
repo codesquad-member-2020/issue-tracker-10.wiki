@@ -36,3 +36,11 @@
 
 ### 사용할 수 없는 Color에 대한 Error 처리
 ![Screenshot 2020-06-12 at 15 25 06](https://user-images.githubusercontent.com/49897409/84471760-fad23580-acc0-11ea-8f29-817bd28f906f.jpg)
+
+## Issues Component
+---
+### Issues Editor(create issues , edit issues) Component 구현 현황
+![Screenshot 2020-06-15 at 00 08 25](https://user-images.githubusercontent.com/49897409/84597107-7dfbb300-ae9c-11ea-81ce-81163d5283f7.jpg)
+
+### Component 분류
+- IssuesEditor : Issues에 관련된 전체적인 Layout을 잡아주는 역할.
