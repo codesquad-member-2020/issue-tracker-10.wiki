@@ -43,4 +43,8 @@
 ![Screenshot 2020-06-15 at 00 08 25](https://user-images.githubusercontent.com/49897409/84597107-7dfbb300-ae9c-11ea-81ce-81163d5283f7.jpg)
 
 ### Component 분류
-- IssuesEditor : Issues에 관련된 전체적인 Layout을 잡아주는 역할.
+- IssuesEditor : Issues에 관련된 전체적인 Layout을 잡아주는 역할 left : Issues 관련 정보 , Right : Label Milestone Picker (재사용 : create Issues , Edit Issues , Issues detail).
+- MarkdownEditor : Markdown을 재사용 할 수 있도록 분류한 Component (onChange 등등 textarea에 update하는 eventHandler를 인자로 받는 로직을 추가할 예정) , ( create Issues , Edit Issues  , Issues detail(댓글 기능에 재사용 가능) )
+- TimelineComment : User Profile Image를 인자로 받아서 말풍선 박스를 만들어 주는 Component (재사용 : 사용자가 create , Edit 할 때 또는 댓글이 여러개 달린 Issues에서 활용 예정)
+
+ 
