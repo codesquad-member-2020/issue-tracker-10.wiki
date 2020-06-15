@@ -18,6 +18,10 @@
   - Milestones 수정 화면
 ![마일스톤수정](https://user-images.githubusercontent.com/58316983/84471488-62d44c00-acc0-11ea-8c2d-ee3e469f5b11.PNG)
 
+- Issues Component
+  - Issues 목록 화면
+![이슈목록화면](https://user-images.githubusercontent.com/58316983/84667314-23765b80-af5d-11ea-8965-c9c1f83cd9f2.PNG)
+
 
 
 ## hoi
