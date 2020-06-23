@@ -1,14 +1,14 @@
 
-###  API 요청 주소 : 52.79.207.15:8080
+# API 요청 주소 : 52.79.207.15:8080
 
 
 ***
 
 
-1. label 관련 api
+## 1. label 관련 api
 
- > label 전체 목록 조회
- - GET) 52.79.207.15:8080/labels
+ (1) `label 전체 목록 조회` 
+  `GET) 52.79.207.15:8080/labels`
 
 ```
 [
@@ -41,8 +41,8 @@
 ]
 ```
 
- > label 생성
- - POST) 52.79.207.15:8080/labels/create
+ (2) `label 생성`
+  `POST) 52.79.207.15:8080/labels/create`
 
    body 에 아래와 같은 label 정보를 담아서 request 해야합니다.
 
@@ -55,8 +55,8 @@
 }
 ```
 
-  > label 수정
- - PUT) 52.79.207.15:8080/labels/{labelId}/edit
+  (3) `label 수정`
+ `PUT) 52.79.207.15:8080/labels/{labelId}/edit`
 
    body 에 아래와 같은 label 정보를 담아서 request 해야합니다.
 
@@ -69,10 +69,10 @@
 }
 ```
 
-2. Milestone 관련 api
+## 2. Milestone 관련 api
 
-> milestone 전체 목록 조회
- - GET) 52.79.207.15:8080/milestones
+ `milestone 전체 목록 조회`
+ `GET) 52.79.207.15:8080/milestones`
 
 ```
 
@@ -112,10 +112,10 @@
 ]
 ```
 
-3. Issue 관련 api
+## 3. Issue 관련 api
 
-> issue 생성시 필요한 label, milestone, user 정보 조회
- - GET) 52.79.207.15:8080/info
+ (1) `issue 생성시 필요한 label, milestone, user 정보 조회`
+  `GET) 52.79.207.15:8080/info`
 
 
 ```
@@ -222,8 +222,8 @@
 ```
 
 
-> issue 전체 목록 조회
- - GET) 52.79.207.15:8080/issues
+(2) `issue 전체 목록 조회`
+ `GET) 52.79.207.15:8080/issues`
 
 ```
 [
@@ -315,8 +315,8 @@
 ]
 ```
 
-> issue 개별 조회
- - GET) 52.79.207.15:8080/issues/{issueId}
+ (3) `issue 개별 조회`
+ `GET) 52.79.207.15:8080/issues/{issueId}`
 
 ```
 {
