@@ -433,10 +433,14 @@
 }
 ```
 
-(4) 이슈 생성
+ (4) `issue 생성`
+ `POST) 52.79.207.15:8080/issues`
+ 
+  `아래와 같이 body 에 값을 넣은 후 request 해주셔야합니다. 라벨이나 assignee가 없으면 [] 빈 배열을 보내주세요`
 
+```
 {
-	"title" : "핑크색",
+    "title" : "핑크색",
     "content" : "빨간색",
     "openedDate" : "10조",
     "milestoneId" : 1,
@@ -444,5 +448,6 @@
     "labelIds" : [1, 2, 3],
     "assigneeIds" : [1]
 }
+```
 
 수정 중 ----
