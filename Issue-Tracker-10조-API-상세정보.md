@@ -114,6 +114,114 @@
 
 3. Issue 관련 api
 
+> issue 생성시 필요한 label, milestone, user 정보 조회
+ - GET) 52.79.207.15:8080/info
+
+
+```
+{
+	"labels":[
+		{
+			"label_id":1,
+			"textColor":"#FFFFF1",
+			"backGroundColor":"#1E90FF1",
+			"description":"testing label1",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":2,
+			"textColor":"#FFFFF2",
+			"backGroundColor":"#1E90FF2",
+			"description":"testing label2",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":3,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label3",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":4,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label4",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":5,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label5",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":6,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label6",
+			"labelName":"BE",
+			"bchecked":false
+		}
+	],
+	"milestones":[
+		{
+			"milestone_id":1,
+			"title":"spring 공부",
+			"description":"spring 공부하기",
+			"dueDate":"2020-06-23 18:23:45.256",
+			"opened":true,
+			"linkIssues":[
+				{
+					"id":1,
+					"isOpen":true
+				},
+				{
+					"id":2,
+					"isOpen":true
+				}
+			],
+			"bchecked":false
+		},
+		{
+			"milestone_id":2,
+			"title":"java 공부",
+			"description":"java 공부하기",
+			"dueDate":"2020-06-23 18:23:45.264",
+			"opened":false,
+			"linkIssues":[
+				{
+					"id":3,
+					"isOpen":false
+				}
+			],
+			"bchecked":false
+		}
+	],
+	"users":[
+		{
+			"user_id":"1",
+			"name":"bohyeon",
+			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+			"bchecked":false
+		},
+		{
+			"user_id":"2",
+			"name":"xp",
+			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+			"bchecked":false
+		}
+	]
+}
+```
+
+
 > issue 전체 목록 조회
  - GET) 52.79.207.15:8080/issues
 
@@ -207,3 +315,102 @@
 ]
 ```
 
+> issue 개별 조회
+ - GET) 52.79.207.15:8080/issues/{issueId}
+
+```
+{
+	"issue_id":1,
+	"title":"eat healthy",
+	"content":"eat organic stuff",
+	"opened_date":"2020-06-01",
+	"closed_date":"2020-06-03",
+	"labels":[
+		{
+			"label_id":1,
+			"textColor":"#FFFFF1",
+			"backGroundColor":"#1E90FF1",
+			"description":"testing label1",
+			"labelName":"BE",
+			"bchecked":true
+		},
+		{
+			"label_id":2,
+			"textColor":"#FFFFF2",
+			"backGroundColor":"#1E90FF2",
+			"description":"testing label2",
+			"labelName":"BE",
+			"bchecked":true
+		},
+		{
+			"label_id":3,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label3",
+			"labelName":"BE",
+			"bchecked":true
+		},
+		{
+			"label_id":4,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label4",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":5,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label5",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":6,
+			"textColor":"#FFFFF3",
+			"backGroundColor":"#1E90FF3",
+			"description":"testing label6",
+			"labelName":"BE",
+			"bchecked":false
+		},
+		{
+			"label_id":7,
+			"textColor":"핑크색",
+			"backGroundColor":"빨간색",
+			"description":"천사",
+			"labelName":"현지",
+			"bchecked":false
+		}
+	],
+	"comments":[
+		{
+			"writer":"bohyeon",
+			"description":"호텔 신라 코딩"
+		},
+		{
+			"writer":"bohyeon",
+			"description":"호텔 신라 코딩?"
+		}
+	],
+	"numberOfComments":2,
+	"assignees":[
+		{
+			"user_id":"1",
+			"name":"bohyeon",
+			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+			"bchecked":false
+		}
+	],
+	"milestone":{
+		"milestone_id":1,
+		"title":"spring 공부",
+		"description":null,
+		"dueDate":null,
+		"opened":null,
+		"linkIssues":null,
+		"bchecked":false
+	},
+	"isOpen":true
+}
+```
