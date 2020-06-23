@@ -73,7 +73,7 @@
 
 ## 2. Milestone 관련 api
 
- `milestone 전체 목록 조회`
+(1) `milestone 전체 목록 조회`
  `GET) 52.79.207.15:8080/milestones`
 
 ```
@@ -113,6 +113,22 @@
 	}
 ]
 ```
+(2)`milestone 수정`
+`PUT)52.79.207.15:8080/milestones/{milestoneId}`
+
+**요청 형식** 
+
+```
+{
+	"title" : "마일스톤 수정",
+	"description": "상세 정보 수정",
+        "dueDate": "2020-06-11T12:48:28+09:00"
+}
+```
+
+🐶일부만 수정하고 싶을 경우 수정하고 싶은 필드만 넣어서 보내주시면 됩니다.
+
+(3)`milestone 삭제` `DELETE)52.79.207.15:8080/milestones/{milestoneId}`
 
 ## 3. Issue 관련 api
 
