@@ -69,5 +69,141 @@
 }
 ```
 
+2. Milestone 관련 api
 
+> milestone 전체 목록 조회
+ - GET) 52.79.207.15:8080/milestones
+
+```
+
+[
+	{
+		"milestone_id":1,
+		"title":"spring 공부",
+		"description":"spring 공부하기",
+		"dueDate":"2020-06-23 18:05:14.183",
+		"opened":true,
+		"linkIssues":[
+			{
+				"id":1,
+				"isOpen":true
+			},
+			{
+				"id":2,
+				"isOpen":true
+			}
+		],
+		"bchecked":false
+	},
+	{
+		"milestone_id":2,
+		"title":"java 공부",
+		"description":"java 공부하기",
+		"dueDate":"2020-06-23 18:05:14.188",
+		"opened":false,
+		"linkIssues":[
+			{
+				"id":3,
+				"isOpen":false
+			}
+		],
+		"bchecked":false
+	}
+]
+```
+
+3. Issue 관련 api
+
+> issue 전체 목록 조회
+ - GET) 52.79.207.15:8080/issues
+
+```
+[
+	{
+		"issue_id":1,
+		"title":"eat healthy",
+		"content":"eat organic stuff",
+		"opened_date":null,
+		"closed_date":null,
+		"labels":[
+			{
+				"label_id":1,
+				"textColor":"#FFFFF1",
+				"backGroundColor":"#1E90FF1",
+				"description":"testing label1",
+				"labelName":"BE",
+				"bchecked":false
+			},
+			{
+				"label_id":2,
+				"textColor":"#FFFFF2",
+				"backGroundColor":"#1E90FF2",
+				"description":"testing label2",
+				"labelName":"BE",
+				"bchecked":false
+			},
+			{
+				"label_id":3,
+				"textColor":"#FFFFF3",
+				"backGroundColor":"#1E90FF3",
+				"description":"testing label3",
+				"labelName":"BE",
+				"bchecked":false
+			}
+		],
+		"comments":null,
+		"numberOfComments":2,
+		"assignees":[
+			{
+				"user_id":"1",
+				"name":"bohyeon",
+				"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+				"bchecked":false
+			}
+		],
+		"milestone":{
+			"milestone_id":1,
+			"title":"spring 공부",
+			"description":null,
+			"dueDate":null,
+			"opened":null,
+			"linkIssues":null,
+			"bchecked":false
+		},
+		"isOpen":true
+	},
+	{
+		"issue_id":3,
+		"title":"eat healthy",
+		"content":"eat organic stuff",
+		"opened_date":null,
+		"closed_date":null,
+		"labels":[
+			{
+				"label_id":1,
+				"textColor":"#FFFFF1",
+				"backGroundColor":"#1E90FF1",
+				"description":"testing label1",
+				"labelName":"BE",
+				"bchecked":false
+			}
+		],
+		"comments":null,
+		"numberOfComments":1,
+		"assignees":[
+
+		],
+		"milestone":{
+			"milestone_id":2,
+			"title":"java 공부",
+			"description":null,
+			"dueDate":null,
+			"opened":null,
+			"linkIssues":null,
+			"bchecked":false
+		},
+		"isOpen":false
+	}
+]
+```
 
