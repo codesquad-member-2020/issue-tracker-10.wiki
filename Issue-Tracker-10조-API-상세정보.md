@@ -432,3 +432,17 @@
 	"isOpen":true
 }
 ```
+
+(4) 이슈 생성
+
+{
+	"title" : "핑크색",
+    "content" : "빨간색",
+    "openedDate" : "10조",
+    "milestoneId" : 1,
+    "authorId" : 1,
+    "labelIds" : [1, 2, 3],
+    "assigneeIds" : [1]
+}
+
+수정 중 ----
