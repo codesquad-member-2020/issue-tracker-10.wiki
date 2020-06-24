@@ -670,3 +670,125 @@
 (5) `issue 삭제`
  `DELETE) 52.79.207.15:8080/issues/{issueId}`
 
+```
+{
+    "httpStatus": "OK",
+    "message": "issue has been deleted"
+}
+```
+
+
+(5) `issue 수정`
+ `PUT) 52.79.207.15:8080/issues/{issueId}`
+
+### Request   바꾸지 않는 항목도 넣어주시고 바꾸고 싶은 항목은 변경하여 넣어주세요
+```
+{
+    "title" : "바꾼타이틀",
+    "content" : "바꾼내용",
+    "openedDate" : "10조",
+    "milestoneId" : 1,
+    "authorId" : 1,
+    "labelIds" : [1, 2, 3],
+    "assigneeIds" : [1]
+}
+```
+
+### Response
+
+```
+
+{
+    "httpStatus": "OK",
+    "message": "Updated Successfully",
+    "data": {
+        "issue_id": 2,
+        "title": "바뀌어라얍",
+        "content": "빨간색",
+        "opened_date": "2020-06-11T12:48:28+09:00",
+        "closed_date": "tbd",
+        "labels": [
+            {
+                "label_id": 1,
+                "textColor": "#fff",
+                "backGroundColor": "rgb(203,92,208)",
+                "description": "testing label1",
+                "labelName": "group 10 is the best",
+                "bchecked": true
+            },
+            {
+                "label_id": 2,
+                "textColor": "#fff",
+                "backGroundColor": "rgb(254,40,119)",
+                "description": "testing label2",
+                "labelName": "XP is beyond silver",
+                "bchecked": true
+            },
+            {
+                "label_id": 3,
+                "textColor": "#fff",
+                "backGroundColor": "rgb(86,185,42)",
+                "description": "testing label3",
+                "labelName": "Hoi is Korean tiger",
+                "bchecked": true
+            },
+            {
+                "label_id": 4,
+                "textColor": "#fff",
+                "backGroundColor": "rgb(118,148,231)",
+                "description": "testing label4",
+                "labelName": "Taek is TaekSin",
+                "bchecked": false
+            },
+            {
+                "label_id": 5,
+                "textColor": "#000",
+                "backGroundColor": "rgb(128,177,104)",
+                "description": "testing label5",
+                "labelName": "Ellie is Alligator",
+                "bchecked": false
+            },
+            {
+                "label_id": 6,
+                "textColor": "바꿔줘",
+                "backGroundColor": "파란색",
+                "description": "10조",
+                "labelName": "라벨네임변경",
+                "bchecked": false
+            }
+        ],
+        "comments": [
+            {
+                "writer": "bohyeon",
+                "description": "호텔 신라 코딩2"
+            }
+        ],
+        "numberOfComments": 1,
+        "assignees": [
+            {
+                "user_id": "1",
+                "name": "bohyeon",
+                "url": "https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+                "bchecked": false
+            },
+            {
+                "user_id": "1",
+                "name": "bohyeon",
+                "url": "https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+                "bchecked": false
+            }
+        ],
+        "milestone": {
+            "milestone_id": 1,
+            "title": "spring 공부",
+            "description": null,
+            "dueDate": null,
+            "opened": null,
+            "linkIssues": null,
+            "bchecked": false
+        },
+        "author": "bohyeon",
+        "isOpen": true
+    }
+}
+```
