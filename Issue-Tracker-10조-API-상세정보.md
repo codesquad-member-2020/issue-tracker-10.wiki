@@ -13,34 +13,28 @@
   `GET) 52.79.207.15:8080/labels`
 
 ```
-[
-	{
-		"label_id":1,
-		"textColor":"#FFFFF1",
-		"backGroundColor":"#1E90FF1",
-		"description":"testing label1",
-		"labelName":"BE",
-		"bchecked":false
-	},
-	{
-		"label_id":2,
-		"textColor":"#FFFFF2",
-		"backGroundColor":"#1E90FF2",
-		"description":"testing label2",
-		"labelName":"BE",
-		"bchecked":false
-	}, 
-                 ... 생략
-
-	{
-		"label_id":6,
-		"textColor":"#FFFFF3",
-		"backGroundColor":"#1E90FF3",
-		"description":"testing label6",
-		"labelName":"BE",
-		"bchecked":false
-	}
-]
+{
+	"httpStatus":"OK",
+	"message":"Requested Successfully",
+	"data":[
+		{
+			"label_id":1,
+			"textColor":"#fff",
+			"backGroundColor":"rgb(203,92,208)",
+			"description":"testing label1",
+			"labelName":"group 10 is the best",
+			"bchecked":false
+		},
+		{
+			"label_id":2,
+			"textColor":"#fff",
+			"backGroundColor":"rgb(254,40,119)",
+			"description":"testing label2",
+			"labelName":"XP is beyond silver",
+			"bchecked":false
+		}
+	]
+}
 ```
 
  (2) `label 생성`
@@ -57,6 +51,22 @@
 }
 ```
 
+### 라벨 생성 성공 후 Response
+```
+{
+	"httpStatus":"OK",
+	"message":"Label has been added",
+	"data":{
+		"label_id":6,
+		"textColor":"핑크색",
+		"backGroundColor":"빨간색",
+		"description":"10조",
+		"labelName":"화이팅",
+		"bchecked":false
+	}
+}
+```
+
   (3) `label 수정`
  `PUT) 52.79.207.15:8080/labels/{labelId}`
 
@@ -64,12 +74,30 @@
 
 ```
 {
-	"textColor":"핑크색",
-	"backGroundColor":"빨간색",
+	"textColor":"바꿔줘",
+	"backGroundColor":"파란색",
 	"description":"10조",
-	"labelName":"화이팅"
+	"labelName":"라벨네임변경"
 }
 ```
+
+### 라벨 수정 성공 후 Response
+
+```
+{
+    "httpStatus": "OK",
+    "message": "label has been edited",
+    "data": {
+        "label_id": 6,
+        "textColor": "바꿔줘",
+        "backGroundColor": "파란색",
+        "description": "10조",
+        "labelName": "라벨네임변경",
+        "bchecked": false
+    }
+}
+```
+
 
 ## 2. Milestone 관련 api
 
@@ -77,123 +105,15 @@
  `GET) 52.79.207.15:8080/milestones`
 
 ```
-
-[
-	{
-		"milestone_id":1,
-		"title":"spring 공부",
-		"description":"spring 공부하기",
-		"dueDate":"2020-06-23 18:05:14.183",
-		"opened":true,
-		"linkIssues":[
-			{
-				"id":1,
-				"isOpen":true
-			},
-			{
-				"id":2,
-				"isOpen":true
-			}
-		],
-		"bchecked":false
-	},
-	{
-		"milestone_id":2,
-		"title":"java 공부",
-		"description":"java 공부하기",
-		"dueDate":"2020-06-23 18:05:14.188",
-		"opened":false,
-		"linkIssues":[
-			{
-				"id":3,
-				"isOpen":false
-			}
-		],
-		"bchecked":false
-	}
-]
-```
-(2)`milestone 수정`
-`PUT)52.79.207.15:8080/milestones/{milestoneId}`
-
-**요청 형식** 
-
-```
 {
-	"title" : "마일스톤 수정",
-	"description": "상세 정보 수정",
-        "dueDate": "2020-06-11T12:48:28+09:00"
-}
-```
-
-🐶일부만 수정하고 싶을 경우 수정하고 싶은 필드만 넣어서 보내주시면 됩니다.
-
-(3)`milestone 삭제` `DELETE)52.79.207.15:8080/milestones/{milestoneId}`
-
-## 3. Issue 관련 api
-
- (1) `issue 생성시 필요한 label, milestone, user 정보 조회`
-  `GET) 52.79.207.15:8080/info`
-
-
-```
-{
-	"labels":[
-		{
-			"label_id":1,
-			"textColor":"#FFFFF1",
-			"backGroundColor":"#1E90FF1",
-			"description":"testing label1",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":2,
-			"textColor":"#FFFFF2",
-			"backGroundColor":"#1E90FF2",
-			"description":"testing label2",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":3,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label3",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":4,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label4",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":5,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label5",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":6,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label6",
-			"labelName":"BE",
-			"bchecked":false
-		}
-	],
-	"milestones":[
+	"httpStatus":"OK",
+	"message":"Requested Successfully",
+	"data":[
 		{
 			"milestone_id":1,
 			"title":"spring 공부",
 			"description":"spring 공부하기",
-			"dueDate":"2020-06-23 18:23:45.256",
+			"dueDate":"2020-06-24 22:55:35.577",
 			"opened":true,
 			"linkIssues":[
 				{
@@ -211,7 +131,7 @@
 			"milestone_id":2,
 			"title":"java 공부",
 			"description":"java 공부하기",
-			"dueDate":"2020-06-23 18:23:45.264",
+			"dueDate":"2020-06-24 22:55:35.583",
 			"opened":false,
 			"linkIssues":[
 				{
@@ -221,21 +141,180 @@
 			],
 			"bchecked":false
 		}
-	],
-	"users":[
-		{
-			"user_id":"1",
-			"name":"bohyeon",
-			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
-			"bchecked":false
-		},
-		{
-			"user_id":"2",
-			"name":"xp",
-			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
-			"bchecked":false
-		}
 	]
+}
+```
+
+(1.5) `milestone 생성`
+`POST)52.79.207.15:8080/milestones`
+
+**요청 형식** 
+
+```
+{
+	"title" : "마일스톤 생성",
+	"description": "상세 정보",
+        "dueDate": "2020-06-11T12:48:28+09:00"
+}
+```
+
+### 마일스톤 생성 성공 후 Response
+
+```
+{
+	"httpStatus":"OK",
+	"message":"Milestone has been created",
+	"data":{
+		"milestone_id":4,
+		"title":"마일스톤 수정",
+		"description":"상세 정보 수정",
+		"dueDate":"2020-06-11 12:48:28",
+		"opened":false,
+		"linkIssues":[
+
+		],
+		"bchecked":false
+	}
+}
+```
+
+
+(2)`milestone 수정`
+`PUT)52.79.207.15:8080/milestones/{milestoneId}`
+
+**요청 형식** 
+
+```
+{
+	"title" : "마일스톤 수정",
+	"description": "상세 정보 수정",
+        "dueDate": "2020-06-11T12:48:28+09:00"
+}
+```
+
+### 마일스톤 수정 성공 후 Response
+```
+{
+	"httpStatus":"OK",
+	"message":"Milestone has been edited",
+	"data":{
+		"milestone_id":4,
+		"title":"마일스톤 수정",
+		"description":"상세 정보 수정",
+		"dueDate":"2020-06-11 12:48:28",
+		"opened":false,
+		"linkIssues":[
+
+		],
+		"bchecked":false
+	}
+}
+```
+
+🐶일부만 수정하고 싶을 경우 수정하고 싶은 필드만 넣어서 보내주시면 됩니다.
+
+(3)`milestone 삭제` `DELETE)52.79.207.15:8080/milestones/{milestoneId}`
+
+## 3. Issue 관련 api
+
+ (1) `issue 생성시 필요한 label, milestone, user 정보 조회`
+  `GET) 52.79.207.15:8080/info`
+
+
+```
+{
+	"httpStatus":"OK",
+	"message":"Requested Successfully",
+	"data":{
+		"labels":[
+			{
+				"label_id":1,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(203,92,208)",
+				"description":"testing label1",
+				"labelName":"group 10 is the best",
+				"bchecked":false
+			},
+			{
+				"label_id":6,
+				"textColor":"바꿔줘",
+				"backGroundColor":"파란색",
+				"description":"10조",
+				"labelName":"라벨네임변경",
+				"bchecked":false
+			}
+		],
+		"milestones":[
+			{
+				"milestone_id":1,
+				"title":"spring 공부",
+				"description":"spring 공부하기",
+				"dueDate":"2020-06-24 22:55:35.577",
+				"opened":true,
+				"linkIssues":[
+					{
+						"id":1,
+						"isOpen":true
+					},
+					{
+						"id":2,
+						"isOpen":true
+					}
+				],
+				"bchecked":false
+			},
+			{
+				"milestone_id":2,
+				"title":"java 공부",
+				"description":"java 공부하기",
+				"dueDate":"2020-06-24 22:55:35.583",
+				"opened":false,
+				"linkIssues":[
+					{
+						"id":3,
+						"isOpen":false
+					}
+				],
+				"bchecked":false
+			},
+			{
+				"milestone_id":3,
+				"title":"더워",
+				"description":"java 공부하기",
+				"dueDate":"2020-06-24 22:55:35.583",
+				"opened":false,
+				"linkIssues":[
+
+				],
+				"bchecked":false
+			},
+			{
+				"milestone_id":4,
+				"title":"마일스톤 수정",
+				"description":"상세 정보 수정",
+				"dueDate":"2020-06-11 12:48:28",
+				"opened":false,
+				"linkIssues":[
+
+				],
+				"bchecked":false
+			}
+		],
+		"users":[
+			{
+				"user_id":"1",
+				"name":"bohyeon",
+				"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+				"bchecked":false
+			},
+			{
+				"user_id":"2",
+				"name":"xp",
+				"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+				"bchecked":false
+			}
+		]
+	}
 }
 ```
 
@@ -244,40 +323,220 @@
  `GET) 52.79.207.15:8080/issues`
 
 ```
-[
-	{
+{
+	"httpStatus":"OK",
+	"message":"Requested Successfully",
+	"data":[
+		{
+			"issue_id":1,
+			"title":"eat healthy",
+			"content":"eat organic stuff",
+			"opened_date":"2020-06-11T12:48:28+09:00",
+			"closed_date":"tbd",
+			"labels":[
+				{
+					"label_id":1,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(203,92,208)",
+					"description":"testing label1",
+					"labelName":"group 10 is the best",
+					"bchecked":false
+				},
+				{
+					"label_id":2,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(254,40,119)",
+					"description":"testing label2",
+					"labelName":"XP is beyond silver",
+					"bchecked":false
+				},
+				{
+					"label_id":3,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(86,185,42)",
+					"description":"testing label3",
+					"labelName":"Hoi is Korean tiger",
+					"bchecked":false
+				}
+			],
+			"numberOfComments":2,
+			"assignees":[
+				{
+					"user_id":"1",
+					"name":"bohyeon",
+					"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+					"bchecked":false
+				}
+			],
+			"milestone":{
+				"milestone_id":1,
+				"title":"spring 공부",
+				"description":null,
+				"dueDate":null,
+				"opened":null,
+				"linkIssues":null,
+				"bchecked":false
+			},
+			"author":"bohyeon",
+			"isOpen":true
+		},
+		{
+			"issue_id":2,
+			"title":"eat healthy",
+			"content":"eat organic stuff",
+			"opened_date":"2020-06-11T12:48:28+09:00",
+			"closed_date":"tbd",
+			"labels":[
+				{
+					"label_id":1,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(203,92,208)",
+					"description":"testing label1",
+					"labelName":"group 10 is the best",
+					"bchecked":false
+				},
+				{
+					"label_id":2,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(254,40,119)",
+					"description":"testing label2",
+					"labelName":"XP is beyond silver",
+					"bchecked":false
+				},
+				{
+					"label_id":3,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(86,185,42)",
+					"description":"testing label3",
+					"labelName":"Hoi is Korean tiger",
+					"bchecked":false
+				}
+			],
+			"numberOfComments":1,
+			"assignees":[
+
+			],
+			"milestone":{
+				"milestone_id":1,
+				"title":"spring 공부",
+				"description":null,
+				"dueDate":null,
+				"opened":null,
+				"linkIssues":null,
+				"bchecked":false
+			},
+			"author":"bohyeon",
+			"isOpen":true
+		},
+		{
+			"issue_id":3,
+			"title":"eat healthy",
+			"content":"eat organic stuff",
+			"opened_date":"2020-06-11T12:48:28+09:00",
+			"closed_date":"tbd",
+			"labels":[
+				{
+					"label_id":1,
+					"textColor":"#fff",
+					"backGroundColor":"rgb(203,92,208)",
+					"description":"testing label1",
+					"labelName":"group 10 is the best",
+					"bchecked":false
+				}
+			],
+			"numberOfComments":1,
+			"assignees":[
+
+			],
+			"milestone":{
+				"milestone_id":2,
+				"title":"java 공부",
+				"description":null,
+				"dueDate":null,
+				"opened":null,
+				"linkIssues":null,
+				"bchecked":false
+			},
+			"author":"bohyeon",
+			"isOpen":false
+		}
+	]
+}
+```
+
+ (3) `issue 개별 조회`
+ `GET) 52.79.207.15:8080/issues/{issueId}`
+
+```
+{
+	"httpStatus":"OK",
+	"message":"Requested Successfully",
+	"data":{
 		"issue_id":1,
 		"title":"eat healthy",
 		"content":"eat organic stuff",
-		"opened_date":null,
-		"closed_date":null,
+		"opened_date":"2020-06-11T12:48:28+09:00",
+		"closed_date":"tbd",
 		"labels":[
 			{
 				"label_id":1,
-				"textColor":"#FFFFF1",
-				"backGroundColor":"#1E90FF1",
+				"textColor":"#fff",
+				"backGroundColor":"rgb(203,92,208)",
 				"description":"testing label1",
-				"labelName":"BE",
-				"bchecked":false
+				"labelName":"group 10 is the best",
+				"bchecked":true
 			},
 			{
 				"label_id":2,
-				"textColor":"#FFFFF2",
-				"backGroundColor":"#1E90FF2",
+				"textColor":"#fff",
+				"backGroundColor":"rgb(254,40,119)",
 				"description":"testing label2",
-				"labelName":"BE",
-				"bchecked":false
+				"labelName":"XP is beyond silver",
+				"bchecked":true
 			},
 			{
 				"label_id":3,
-				"textColor":"#FFFFF3",
-				"backGroundColor":"#1E90FF3",
+				"textColor":"#fff",
+				"backGroundColor":"rgb(86,185,42)",
 				"description":"testing label3",
-				"labelName":"BE",
+				"labelName":"Hoi is Korean tiger",
+				"bchecked":true
+			},
+			{
+				"label_id":4,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(118,148,231)",
+				"description":"testing label4",
+				"labelName":"Taek is TaekSin",
+				"bchecked":false
+			},
+			{
+				"label_id":5,
+				"textColor":"#000",
+				"backGroundColor":"rgb(128,177,104)",
+				"description":"testing label5",
+				"labelName":"Ellie is Alligator",
+				"bchecked":false
+			},
+			{
+				"label_id":6,
+				"textColor":"바꿔줘",
+				"backGroundColor":"파란색",
+				"description":"10조",
+				"labelName":"라벨네임변경",
 				"bchecked":false
 			}
 		],
-		"comments":null,
+		"comments":[
+			{
+				"writer":"bohyeon",
+				"description":"호텔 신라 코딩"
+			},
+			{
+				"writer":"bohyeon",
+				"description":"호텔 신라 코딩?"
+			}
+		],
 		"numberOfComments":2,
 		"assignees":[
 			{
@@ -296,140 +555,9 @@
 			"linkIssues":null,
 			"bchecked":false
 		},
+		"author":"bohyeon",
 		"isOpen":true
-	},
-	{
-		"issue_id":3,
-		"title":"eat healthy",
-		"content":"eat organic stuff",
-		"opened_date":null,
-		"closed_date":null,
-		"labels":[
-			{
-				"label_id":1,
-				"textColor":"#FFFFF1",
-				"backGroundColor":"#1E90FF1",
-				"description":"testing label1",
-				"labelName":"BE",
-				"bchecked":false
-			}
-		],
-		"comments":null,
-		"numberOfComments":1,
-		"assignees":[
-
-		],
-		"milestone":{
-			"milestone_id":2,
-			"title":"java 공부",
-			"description":null,
-			"dueDate":null,
-			"opened":null,
-			"linkIssues":null,
-			"bchecked":false
-		},
-		"isOpen":false
 	}
-]
-```
-
- (3) `issue 개별 조회`
- `GET) 52.79.207.15:8080/issues/{issueId}`
-
-```
-{
-	"issue_id":1,
-	"title":"eat healthy",
-	"content":"eat organic stuff",
-	"opened_date":"2020-06-01",
-	"closed_date":"2020-06-03",
-	"labels":[
-		{
-			"label_id":1,
-			"textColor":"#FFFFF1",
-			"backGroundColor":"#1E90FF1",
-			"description":"testing label1",
-			"labelName":"BE",
-			"bchecked":true
-		},
-		{
-			"label_id":2,
-			"textColor":"#FFFFF2",
-			"backGroundColor":"#1E90FF2",
-			"description":"testing label2",
-			"labelName":"BE",
-			"bchecked":true
-		},
-		{
-			"label_id":3,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label3",
-			"labelName":"BE",
-			"bchecked":true
-		},
-		{
-			"label_id":4,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label4",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":5,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label5",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":6,
-			"textColor":"#FFFFF3",
-			"backGroundColor":"#1E90FF3",
-			"description":"testing label6",
-			"labelName":"BE",
-			"bchecked":false
-		},
-		{
-			"label_id":7,
-			"textColor":"핑크색",
-			"backGroundColor":"빨간색",
-			"description":"천사",
-			"labelName":"현지",
-			"bchecked":false
-		}
-	],
-	"comments":[
-		{
-			"writer":"bohyeon",
-			"description":"호텔 신라 코딩"
-		},
-		{
-			"writer":"bohyeon",
-			"description":"호텔 신라 코딩?"
-		}
-	],
-	"numberOfComments":2,
-	"assignees":[
-		{
-			"user_id":"1",
-			"name":"bohyeon",
-			"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
-			"bchecked":false
-		}
-	],
-	"milestone":{
-		"milestone_id":1,
-		"title":"spring 공부",
-		"description":null,
-		"dueDate":null,
-		"opened":null,
-		"linkIssues":null,
-		"bchecked":false
-	},
-	"isOpen":true
 }
 ```
 
@@ -450,8 +578,95 @@
 }
 ```
 
+```
+
+{
+	"httpStatus":"OK",
+	"message":"Issue has been created",
+	"data":{
+		"issue_id":5,
+		"title":"핑크색",
+		"content":"빨간색",
+		"opened_date":"10조",
+		"closed_date":"tbd",
+		"labels":[
+			{
+				"label_id":1,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(203,92,208)",
+				"description":"testing label1",
+				"labelName":"group 10 is the best",
+				"bchecked":true
+			},
+			{
+				"label_id":2,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(254,40,119)",
+				"description":"testing label2",
+				"labelName":"XP is beyond silver",
+				"bchecked":true
+			},
+			{
+				"label_id":3,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(86,185,42)",
+				"description":"testing label3",
+				"labelName":"Hoi is Korean tiger",
+				"bchecked":true
+			},
+			{
+				"label_id":4,
+				"textColor":"#fff",
+				"backGroundColor":"rgb(118,148,231)",
+				"description":"testing label4",
+				"labelName":"Taek is TaekSin",
+				"bchecked":false
+			},
+			{
+				"label_id":5,
+				"textColor":"#000",
+				"backGroundColor":"rgb(128,177,104)",
+				"description":"testing label5",
+				"labelName":"Ellie is Alligator",
+				"bchecked":false
+			},
+			{
+				"label_id":6,
+				"textColor":"바꿔줘",
+				"backGroundColor":"파란색",
+				"description":"10조",
+				"labelName":"라벨네임변경",
+				"bchecked":false
+			}
+		],
+		"comments":[
+
+		],
+		"numberOfComments":0,
+		"assignees":[
+			{
+				"user_id":"1",
+				"name":"bohyeon",
+				"url":"https://avatars3.githubusercontent.com/u/52371228?s=460&u=a8d3d9d22c8a07e5393f265f211585f1a956f3d8&v=4",
+				"bchecked":false
+			}
+		],
+		"milestone":{
+			"milestone_id":1,
+			"title":"spring 공부",
+			"description":null,
+			"dueDate":null,
+			"opened":null,
+			"linkIssues":null,
+			"bchecked":false
+		},
+		"author":"bohyeon",
+		"isOpen":true
+	}
+}
+```
+
+
 (5) `issue 삭제`
  `DELETE) 52.79.207.15:8080/issues/{issueId}`
 
-
-수정 중 ----
