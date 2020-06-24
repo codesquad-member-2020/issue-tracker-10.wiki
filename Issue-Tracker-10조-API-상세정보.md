@@ -58,7 +58,7 @@
 ```
 
   (3) `label 수정`
- `PUT) 52.79.207.15:8080/labels/{labelId}/edit`
+ `PUT) 52.79.207.15:8080/labels/{labelId}`
 
    body 에 아래와 같은 label 정보를 담아서 request 해야합니다.
 
